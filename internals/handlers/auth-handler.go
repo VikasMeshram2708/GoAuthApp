@@ -126,3 +126,13 @@ func Login(c *gin.Context) {
 		"token":   tokenString,
 	})
 }
+
+// validate
+
+func Validate(c *gin.Context) {
+	user, _ := c.Get("user")
+	c.JSON(http.StatusOK, gin.H{
+		"message": user,
+	})
+	return
+}

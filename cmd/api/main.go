@@ -32,6 +32,7 @@ func main() {
 	// sign up route
 	router.POST("/signup", handlers.SignUP)
 	router.POST("/login", handlers.Login)
+	router.GET("/validate", handlers.Validate)
 
 	port := os.Getenv("PORT")
 	if port == "" {
